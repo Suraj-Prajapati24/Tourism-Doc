@@ -1,0 +1,105 @@
+
+body{
+  display: flex;
+  flex-direction: column;
+  /* gap: 10px; */
+}
+*{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.nav-logo-section{
+  text-align: center;
+  h1{
+    letter-spacing: 2px;
+    text-decoration: 2px;
+  } 
+  img{
+    height: 150px;
+    width: 300px;
+  }
+  position: sticky;
+  top: 0;
+  background-color: white;
+}
+
+.nav-header{
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-menu-items { 
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  margin:auto;
+  margin-top: 20px;
+}
+
+.main-div{
+  background-color: rgba(160, 124, 134, 0.1);
+}
+
+.main-section{
+  min-height: 400px;
+  width: 900px;
+  margin: auto;
+  padding: 10px;
+  text-align: justify;
+  line-height: 25px;
+}
+
+ .nav-link{
+  color: rgb(233, 44, 76);
+  border-radius: 20px;
+  margin-right: 10px;
+  padding: 10px;
+  background-color: aqua;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+.nav-link:active{
+  color: aliceblue;
+  background-color: black;
+}
+
+.active-div{
+  color: aliceblue;
+  background-color: black;
+}
+
+.button{
+  border-radius: 20px;
+  padding: 10px;
+  color: blue;
+  background-color: wheat;
+  cursor: pointer;
+}
+
+.disabled-btn{
+  opacity: 60%;
+  cursor: not-allowed;
+  
+}
+
+.main{
+  position: relative;
+}
+
+.main-navigator{
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.navigator-btns{
+  width: 60%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font: large;
+  padding: 6px 4px;
+}
